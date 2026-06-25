@@ -1,0 +1,8 @@
+numpy
+dimod
+dwave-samplers
+pulp
+streamlit
+matplotlib
+pandas
+#   pip install -e ./orbit-0.6.0
